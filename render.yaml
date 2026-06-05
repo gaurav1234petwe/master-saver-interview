@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: master-saver-interview
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: RETELL_API_KEY
+        sync: false
+      - key: RETELL_AGENT_ID
+        value: agent_5b7ce5c59ace7ff49dcf111a4a
+      - key: NODE_VERSION
+        value: 20
